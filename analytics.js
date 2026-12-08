@@ -64,7 +64,7 @@
         + '  <span class="exit-eyebrow">Before you go</span>'
         + '  <h3 id="exit-title">Grab the Milwaukee Local Guide.</h3>'
         + '  <p>My honest, opinionated take on where to live, eat, walk, and settle in. Free, delivered by email.</p>'
-        + '  <a href="https://emilywalczak.myflodesk.com/g89xageera" target="_blank" rel="noopener" class="btn btn-primary" data-track="exit_intent_guide_click">Send Me the Guide</a>'
+        + '  <a href="https://emilypaigeandco.myflodesk.com/g89xageera" target="_blank" rel="noopener" class="btn btn-primary" data-track="exit_intent_guide_click">Send Me the Guide</a>'
         + '</div>';
       document.body.appendChild(wrap);
       var close = function() {
