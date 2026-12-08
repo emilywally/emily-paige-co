@@ -146,7 +146,7 @@
 # browsers never cache the old form. Must stay ABOVE the 404 rule.
 [[redirects]]
   from = "/buyer-questionnaire"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSeIEXEpYS7b6PGHI2Q-2ftXEj_t1JvkCCItX0kifrfZWOMoNA/viewform"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSfHWTkXB6S53x71rUwzTpm3es-DTu-_aN1lHt_4ONqhWcY2Vw/viewform"
   status = 302
   force = true
 
