@@ -2,7 +2,7 @@
 
 **Cadence rule:** 1 post per week, drafted Monday morning. (Set by Emily 2026-07-26, replacing the earlier 3x-weekly ramp; one well-researched post beats three thin ones.)
 
-**Posts published:** 12
+**Posts published:** 13
 **Current mode:** weekly
 
 ## Data rules (non-negotiable)
@@ -51,6 +51,7 @@ Mark ✅ when published, ⬜ when still in queue. Order flexible; pick what feel
 
 ### Seller playbook
 - ✅ 2026-09-28, What is your Milwaukee home worth? *(Follow Up Boss: 3-week sweep, 2026-09-07 to 2026-09-28, 611 notes reviewed. Sellers guessing at value was a top theme (5 mentions): all 4 seller questionnaires in the window cited a Zillow/Realtor.com estimate or an old assessment rather than a real number, and one exchange clarified a tax assessment is not market value. Confirmed by web research on Zestimate error rates. Not covered in the Journal; FAQ only touches valuation in passing. First seller-focused post since the market-update piece; prior four posts skewed buyer-side. Used the GMAR August 2026 report (same as the 2026-09-21 post, no newer report out yet). Flagged Emily's 3-day/108%-of-asking listing figures for reconfirmation before publish, last known as of 2026-08-17. Overlaps loosely with the "Pricing your Milwaukee home" backlog item below; that one is still open for a deeper, prep-and-strategy-focused follow-up.)*
+- ✅ 2026-12-07, What should you fix before selling your house in Milwaukee? *(Follow Up Boss: 3-week sweep, 2026-11-16 to 2026-12-07, 122 notes scanned; in the 3 seller consult summaries, which repairs are worth doing and fix vs. credit came up in 2, moving out and staging in 2, and one seller expected to recoup renovation spend. Buyer-side top themes (lender recommendations, lease timing, winter vs. spring) were already covered. Confirmed by web research: "what to fix / what not to fix before selling" is high-volume, and Milwaukee results are dominated by as-is cash buyers. Goes deeper than the faq.html and services/selling.html repair answers; companion to the unpublished sell-now-or-wait-for-spring and how-long-to-sell drafts. Used the GMAR October 2026 report, released 2026-11-13, and Freddie Mac PMMS of 2026-12-03. Cut an older-homes inspection section to stay near 1,000 words. Emily's edits 2026-12-08: recommend staging (not "no need to rent furniture"); updates buyers expect, like paint and a dated kitchen, make sellers money, while big personal projects (special-order tile, a touchless toilet) do not; comps point kept; spring market Feb 1 to Mar 1; Condition Report paragraph removed. Emily's 3-day listing average flagged for reconfirmation. Approved and published by Emily 2026-12-08; same commit updated the winter post's spring-market timing to Feb 1 to Mar 1 and added seller guidance to BLOG-STANDARDS.md.)*
 - ⬜ Pricing your Milwaukee home in the current market
 - ⬜ Prep before listing: 10 things worth doing, 10 things not to bother
 - ⬜ What to do the week your house goes live

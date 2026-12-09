@@ -24,6 +24,13 @@ Target register, per ERA: **warm, confident, conversational, personable, assured
 - No emojis. No exclamation points.
 - **Never use "actually".** Emily: it is a dead giveaway for AI. Cut it rather than swapping in "really" or "truly", which read the same way. Applies to titles, headings, excerpts, meta descriptions and GBP posts.
 
+## Seller guidance (Emily, 2026-12-08)
+
+- **Recommend staging.** Never tell sellers they do not need to stage or "rent furniture." Staging is worth doing whether they have moved out or not; it starts with editing and decluttering.
+- **Updates buyers expect make sellers money.** Fresh paint and bringing a dated kitchen up to what buyers expect at that price point pay off. Big personal projects nobody else cares about (special-order tile, a touchless toilet) do not. Buyers pay what comparable sales support, not what the work cost.
+- **Milwaukee's spring market starts between February 1 and March 1**, depending on the year. November and December are the winter market.
+- **Do not tell sellers to fill out the Real Estate Condition Report early** or treat it as a prep tool.
+
 ## Data rules (non-negotiable)
 
 Emily's readers are in Milwaukee. Statewide Wisconsin figures do not speak to them, and the Milwaukee market behaves differently from the rest of the state.
