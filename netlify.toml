@@ -152,7 +152,7 @@
 
 [[redirects]]
   from = "/seller-questionnaire"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLScoLaueGe5tDapclq1qIp-3wDiBnnaTF2VYSMWSAKMpxW0W8A/viewform"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSeaLWa1qv9a6OaW9PJTaLhnDuLrEkalVH4odmwSWKNpBuBkOg/viewform"
   status = 302
   force = true
 
